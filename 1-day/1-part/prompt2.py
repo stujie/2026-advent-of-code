@@ -10,7 +10,7 @@ ids = [int(i) for i in input_file.read().splitlines() if i.strip()]
 
 # last 3 unique ids & their counts
 counts = Counter(ids)
-last_3 = [id_num for id_num, count in counts.most_common()[None:-4:-1]]
+last_3 = [id_num for id_num, count in counts.most_common()[None:-4:-1]] # there has to be a better way to do this
 print(last_3)
 
 # calculate product of last 3 ids
