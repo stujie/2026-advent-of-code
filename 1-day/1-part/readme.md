@@ -52,8 +52,6 @@ Analyze your list of IDs. `What do you get if you multiply together the three ID
 
 ### --- Part 2 ---
 
---- Part Two ---
-
 That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
 
 While they're loaded onto the train, you go to help the Elves looking for the remaining three types of things they need: `thingamabobs, thingamajigs, and screws`. One of the Elves vaguely recalls her grandfather complaining about how he had to walk all the way across the shed every time he needed a thingamajig, thingamabob, `or` a screw, since there were always so few containers of each.
